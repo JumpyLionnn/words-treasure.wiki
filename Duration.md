@@ -1,0 +1,1 @@
+When you are hosting a game you can select the duration of it. the duration controls the time the players have to write words during the game.
